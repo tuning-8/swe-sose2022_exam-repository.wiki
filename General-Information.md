@@ -4,6 +4,6 @@
 
 - [OpenMensa](https://openmensa.org/#6/46.661/13.321) is a free database for canteens and cafeterias in Germany. The website provides the     menus of numerous canteens. OpenMensa is completely free and collaborative developed. The server is run by volunteers and without financial or commercial intent, available to the public.
 
-- There are different ways of working on the project. As a Parser-Developer you extract the menu data from the website of the canteen and provide it in a certain data-format. The App-Developer uses this data to create applications wich can be accessed by the OpenMensa-Users.
+- There are different ways of working on the project. As a Parser-Developer you extract the menu data from the website of the canteen and provide it in a certain data-format. The App-Developer uses this data to create applications which can be accessed by the OpenMensa-Users.
 
 - You can find the OpenMensa project on [GitHub](github.com/openmensa/openmensa).
