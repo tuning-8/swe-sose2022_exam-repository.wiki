@@ -1,4 +1,52 @@
-# References
+# General structure
+The code is divided into three main parts. Each part has a corresponding main class.
+
+## HtmlParser
+- responsible for fetching all important information from the URL of the student service
+
+### HTML
+
+> The HyperText Markup Language or HTML is the standard markup language for documents designed to be displayed in a web browser.
+[^1]
+
+- a HTML document is structured in nodes
+- each node has a hierarchical level (s. Example)
+- the root node is the first element
+- each node can have any number of so called child nodes
+- each node can have different Attributes (elements to control behaviour)
+- some information of the student service are within the nodes content
+```html
+<div class="menu_title">
+  Mediterrane Pastabowl mit Hähnchen, Mozzarella, Grillgemüse
+</div>
+```
+- other information are directly in the an attribute value
+```html
+<div class="menu_day active" date="20.07.2022">
+```
+
+#### Example [^1]
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>This is a title</title>
+  </head>
+  <body>
+    <div>
+        <p>Hello world!</p>
+    </div>
+  </body>
+</html>
+```
+
+## Menu
+- stores the information in hierarchical subclasses (menu -> weekday -> category -> dish)
+
+## XmlWriter
+- implements the functionality to write the menu information into a .xml file according to [OpenMensa Format](https://docs.openmensa.org/feed/v2/#feed-example)
+
+# Extensions
 
 ## Html Agility Pack
 
@@ -14,4 +62,5 @@
 - If the feed is not valid with respect to the OpenMensa XML schema all contained data will be ignored.
 - To make sure the feed is valid we are using this [XML Validator](https://www.freeformatter.com/xml-validator-xsd.html). We are uploading the generated _OpenMensa.xml_ document and the _open-mesa-v2.xsd_ file containing the OpenMensa schema. The schema can be downloaded [here](http://openmensa.org/open-mensa-v2.xsd).
 
-
+---
+[^1]: Wikipedia (https://en.wikipedia.org/wiki/HTML)
