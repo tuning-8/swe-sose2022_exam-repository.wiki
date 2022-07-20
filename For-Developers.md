@@ -7,7 +7,7 @@ The code is divided into three main parts. Each part has a corresponding main cl
 ### HTML
 
 > The HyperText Markup Language or HTML is the standard markup language for documents designed to be displayed in a web browser.
-[^1]
+<sup>[1](#myfootnote1)</sup>
 
 - a HTML document is structured in nodes
 - each node has a hierarchical level (s. Example)
@@ -25,7 +25,7 @@ The code is divided into three main parts. Each part has a corresponding main cl
 <div class="menu_day active" date="20.07.2022">
 ```
 
-#### Example [^1]
+#### Example <sup>[1](#myfootnote1)</sup>
 ```html
 <!DOCTYPE html>
 <html>
@@ -63,4 +63,6 @@ The code is divided into three main parts. Each part has a corresponding main cl
 - To make sure the feed is valid we are using this [XML Validator](https://www.freeformatter.com/xml-validator-xsd.html). We are uploading the generated _OpenMensa.xml_ document and the _open-mesa-v2.xsd_ file containing the OpenMensa schema. The schema can be downloaded [here](http://openmensa.org/open-mensa-v2.xsd).
 
 ---
-[^1]: Wikipedia (https://en.wikipedia.org/wiki/HTML)
+<a name="myfootnote1">1</a>: [Wikipedia](https://en.wikipedia.org/wiki/HTML_attribute)
+
+---
