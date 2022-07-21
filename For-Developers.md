@@ -52,7 +52,7 @@ The code is divided into three main parts. Each part has a corresponding main cl
 <sup>[2](#myfootnote2)</sup>
 
 - XML "does **not** do anything". It is simply information wrapped in tags.
-- Many Computer systems contain data in incompatible data formats. That makes it quite hard to exchange data them. Xml stores data in plain text format, that is completely software- and hardware-independent. 
+- Many Computer systems contain data in incompatible data formats. That makes it quite hard to exchange data between them. Xml stores data in plain text format, that is completely software- and hardware-independent. 
 - XML and HTML look really similar, still there are many differences. You can find a comprehensive comparison of these two [here](https://www.guru99.com/xml-vs-html-difference.html#7).
 
 #### Example
