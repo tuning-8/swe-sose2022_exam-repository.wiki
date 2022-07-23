@@ -1,5 +1,5 @@
 # General structure
-The code is divided into three main parts. Each part has a corresponding main class.
+The logical structure of the code is divided into three main parts. Each part has a corresponding main class.
 
 ---
 
@@ -11,23 +11,17 @@ The code is divided into three main parts. Each part has a corresponding main cl
 > The HyperText Markup Language or HTML is the standard markup language for documents designed to be displayed in a web browser.
 <sup>[1](#myfootnote1)</sup>
 
-- a HTML document is structured in nodes
-- each node has a hierarchical level (s. Example)
-- the root node is the first element
-- each node can have any number of so called child nodes
-- each node can have different Attributes (elements to control behaviour)
-- some information of the student service are within the nodes content
-```html
-<div class="menu_title">
-  Mediterrane Pastabowl mit Hähnchen, Mozzarella, Grillgemüse
-</div>
-```
-- other information are directly in the an attribute value
-```html
-<div class="menu_day active" date="20.07.2022">
-```
+- Nodes:
+  - a HTML document is structured in nodes
+  - each node has a hierarchical level (s. Example)
+  - each node can have different **Attributes** (elements to control behaviour)
+  - each node can contain information within the nodes **Content** (string format)
+- Special Nodes:
+  - **root node**: is the first element (first level in hierarchy)
+  - **child node**: each node can have any number of child nodes (one hierarchical level below)
+  - **parent node**: every node except the root node has exactly one parent node (one hierarchical level above)
 
-#### Example <sup>[1](#myfootnote1)</sup>
+#### Example 1: Basic HTML document <sup>[1](#myfootnote1)</sup>
 ```html
 <!DOCTYPE html>
 <html>
@@ -41,6 +35,19 @@ The code is divided into three main parts. Each part has a corresponding main cl
   </body>
 </html>
 ```
+
+#### Example 2: Information within Content
+```html
+<div class="menu_title">
+  Mediterrane Pastabowl mit Hähnchen, Mozzarella, Grillgemüse
+</div>
+```
+
+#### Example 3: Information within Attribute
+```html
+<div class="menu_day active" date="20.07.2022">
+```
+
 ---
 
 ## Menu
