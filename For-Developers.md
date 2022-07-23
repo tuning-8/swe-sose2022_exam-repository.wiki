@@ -1,6 +1,8 @@
 # General structure
 The code is divided into three main parts. Each part has a corresponding main class.
 
+---
+
 ## HtmlParser
 - responsible for fetching all important information from the URL of the student service
 
@@ -39,9 +41,12 @@ The code is divided into three main parts. Each part has a corresponding main cl
   </body>
 </html>
 ```
+---
 
 ## Menu
 - stores the information in hierarchical subclasses (menu -> weekday -> category -> dish)
+
+---
 
 ## XmlWriter
 - implements the functionality to write the menu information into a .xml file according to [OpenMensa Format](https://docs.openmensa.org/feed/v2/#feed-example).
@@ -80,12 +85,18 @@ The code is divided into three main parts. Each part has a corresponding main cl
 - If the feed is not valid with respect to the OpenMensa XML schema all contained data will be ignored.
 - To make sure the feed is valid we are using this [XML Validator](https://www.freeformatter.com/xml-validator-xsd.html). We are uploading the generated _OpenMensa.xml_ document and the _open-mesa-v2.xsd_ file containing the OpenMensa schema. The schema can be downloaded [here](http://openmensa.org/open-mensa-v2.xsd).
 
+---
+---
 
 # Extensions
+
+---
 
 ## Html Agility Pack
 
 - The _HTML_ _Agility_ _Pack_ - developed by [ZZZ Projects](https://zzzprojects.com) - is an HTML Parser, that we are using to extract the important data from the website of the student administration Freiberg. The [HTML Agility Pack Website](https://html-agility-pack.net/documentation) provides a documentation on how to use the HTML Agility Pack.
+
+---
 
 ## XmlTextWriter
 
