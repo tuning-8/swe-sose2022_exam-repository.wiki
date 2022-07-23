@@ -8,4 +8,4 @@ In this section are information about the development process and an overview ab
 ---
 
 # [General Information](https://github.com/tuning-8/swe-sose2022_exam-repository/wiki/General-Information)
-In this section are more detailed information about the OpenMensa project.
+In this section contains more information about the OpenMensa project.
