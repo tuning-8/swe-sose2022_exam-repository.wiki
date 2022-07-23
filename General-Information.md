@@ -6,7 +6,7 @@
 
 - There are different ways of working on the project. As a Parser-Developer you extract the menu data from the website of the canteen and provide it in a certain data-format. The App-Developer uses this data to create applications which can be accessed by the OpenMensa-Users.
 
-- You can find the OpenMensa project on [GitHub](github.com/openmensa/openmensa).
+- You can find the OpenMensa project on [GitHub](https://github.com/openmensa/openmensa).
 
 # Mensa TU Freiberg
 
