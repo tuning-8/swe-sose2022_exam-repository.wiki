@@ -106,11 +106,14 @@ In the following the corresponding classes of each main part are listed and expl
 # Code
 All code of this project is written in the programming language [C#](https://dotnet.microsoft.com/en-us/languages/csharp)
 
+## Documentation
+The Documentation of the code is mainly provided by comments in the scripts.
 
 ---
 ---
 
 # Extensions
+For this project we used some framework implementation that you can see below
 
 ---
 
