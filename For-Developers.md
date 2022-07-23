@@ -1,4 +1,4 @@
-# General structure
+# Structure
 The logical structure of the code is divided into three main parts. Each part has a corresponding main class.
 
 ---
