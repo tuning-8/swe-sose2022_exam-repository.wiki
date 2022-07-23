@@ -8,6 +8,11 @@
 
 - You can find the OpenMensa project on [GitHub](https://github.com/openmensa/openmensa).
 
+---
+
 # Mensa TU Freiberg
 
-- You can find the Mensa menu on the [website](https://www.studentenwerk-freiberg.de/freiberg/essen-trinken/speiseplan/) of the student administration Freiberg.
+- The menu data is provided by the student service Freiberg, which is responsible for the canteens of the TU Freiberg and the UAS Mittweida
+- You can find the Mensa menu for the
+  - Freiberg canteen [here](https://www.studentenwerk-freiberg.de/freiberg/essen-trinken/speiseplan/)
+  - Mittweida canteen [here](https://www.studentenwerk-freiberg.de/mittweida/essen-trinken/speiseplan/)
