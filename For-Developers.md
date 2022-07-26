@@ -136,7 +136,27 @@ For this project we used some framework implementation that you can see below
 ---
 
 # Sources
-<a name="myfootnote1">1</a>: [Wikipedia](https://en.wikipedia.org/wiki/HTML_attribute)
-<a name="myfootnote2">2</a>: [Wikipedia](https://en.wikipedia.org/wiki/XML)
+## Theory
+- <a name="myfootnote1">1</a>: [Wikipedia: HTML attribute](https://en.wikipedia.org/wiki/HTML_attribute)
+- <a name="myfootnote2">2</a>: [Wikipedia: XML](https://en.wikipedia.org/wiki/XML)
+## Doxygen
+- https://pages.cs.wisc.edu/~jignesh/cs564/notes/Doxygen.pdf)
+- https://riptutorial.com/doxygen)
+
+## UML Diagram
+- https://pdf.plantuml.net/PlantUML_Language_Reference_Guide_en.pdf#section.3
+
+## C# and dotnet
+- https://docs.microsoft.com/en-us/dotnet/csharp/
+- https://www.w3schools.com/cs/index.php
+- https://github.com/TUBAF-IfI-LiaScript/VL_Softwareentwicklung
+
+## HTML Agility Pack
+- https://html-agility-pack.net/parser
+- https://www.c-sharpcorner.com/UploadFile/9b86d4/getting-started-with-html-agility-pack/
+
+## GitHub
+- https://docs.github.com/en
+- https://github.com/fb89zila/exam-repo_swe-sose21
 
 ---
