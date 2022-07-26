@@ -133,7 +133,9 @@ For this project we used some framework implementation that you can see below
 - We are using the _XmlTextWriter_ class in order to write our parsed menu-data into the .xml file that is required by OpenMensa. You can find the full documentation of this class on the [Microsoft Website](https://docs.microsoft.com/en-us/dotnet/api/system.xml.xmltextwriter?view=net-6.0).
 
 ---
-### Sources
+---
+
+# Sources
 <a name="myfootnote1">1</a>: [Wikipedia](https://en.wikipedia.org/wiki/HTML_attribute)
 <a name="myfootnote2">2</a>: [Wikipedia](https://en.wikipedia.org/wiki/XML)
 
