@@ -139,6 +139,11 @@ For this project we used some framework implementation that you can see below
 ## Theory
 - <a name="myfootnote1">1</a>: [Wikipedia: HTML attribute](https://en.wikipedia.org/wiki/HTML_attribute)
 - <a name="myfootnote2">2</a>: [Wikipedia: XML](https://en.wikipedia.org/wiki/XML)
+
+## OpenMensa
+- https://openmensa.org/#5/48.893/11.194
+- https://docs.openmensa.org
+
 ## Doxygen
 - https://pages.cs.wisc.edu/~jignesh/cs564/notes/Doxygen.pdf)
 - https://riptutorial.com/doxygen)
