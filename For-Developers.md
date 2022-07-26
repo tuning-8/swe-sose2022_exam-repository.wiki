@@ -3,7 +3,7 @@ The logical structure of the code is divided into three main parts, the HTML fet
 For better clarity the code is divided into different sub documents:
 - **HtmlParser.cs** : implements the HTML fetching
 - **IngredientsTranslator.cs**: translation of ingredients abbreviations/numbers provided by the student service into the corresponding information (e.g. '2' = 'mit Farbstoff')
-- **Menu.cs** : storage o the data in subclasses
+- **Menu.cs** : storage of the data in subclasses
 - **Parser.cs**: includes Main-function and all necessary class instances
 - **XmlWriter.cs**: handles the XML Writing
 
@@ -154,6 +154,10 @@ For this project we used some framework implementation that you can see below
 ## HTML Agility Pack
 - https://html-agility-pack.net/parser
 - https://www.c-sharpcorner.com/UploadFile/9b86d4/getting-started-with-html-agility-pack/
+
+## XmlTextWriter
+- https://docs.microsoft.com/de-de/dotnet/api/system.xml.xmltextwriter?view=net-6.0
+- https://www.codeguru.com/csharp/a-simple-way-to-write-xml-in-net-xmltextwriter/
 
 ## GitHub
 - https://docs.github.com/en
