@@ -9,6 +9,10 @@ For better clarity the code is divided into different sub documents:
 
 In the following the corresponding classes of each main part are listed and explained.
 
+## UML Diagram
+
+![classstructure_swe_exam](https://user-images.githubusercontent.com/93139988/180949314-a896d420-506c-4878-962d-9038c8623bc7.png)
+
 ---
 
 ## HtmlParser
