@@ -111,7 +111,8 @@ In the following the corresponding classes of each main part are listed and expl
 All code of this project is written in the programming language [C#](https://dotnet.microsoft.com/en-us/languages/csharp)
 
 ## Documentation
-The Documentation of the code is mainly provided by comments in the scripts.
+The Documentation of the code is mainly provided by comments in the scripts. An overview of the code can be found [here](https://tuning-8.github.io/swe-sose2022_exam-repository/OpenMensa_Parser/OpenMensa_Parser/docs/html/index.html).
+The site was generated with the help of [doxygen](https://www.doxygen.nl/index.html).
 
 ---
 ---
