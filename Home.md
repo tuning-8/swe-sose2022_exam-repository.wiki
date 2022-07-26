@@ -11,5 +11,6 @@ In this section are information about the development process and an overview ab
 This section contains more information about the OpenMensa project.
 
 --
-#[Development Process]https://github.com/tuning-8/swe-sose2022_exam-repository/wiki/Development-Process
+
+# [Development Process]https://github.com/tuning-8/swe-sose2022_exam-repository/wiki/Development-Process
 In this section you find a quick explanation of how the project was realized.
